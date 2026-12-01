@@ -1,0 +1,10 @@
+# Versions used for the case study (Google Colab, NVIDIA T4, 30 November 2026)
+python==3.13
+torch==2.14.1
+numpy==2.4.6
+scipy==1.16.3
+scikit-image==0.25.2
+nibabel
+pandas
+matplotlib
+kaggle

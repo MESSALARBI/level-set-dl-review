@@ -1,0 +1,42 @@
+{
+ "WT": {
+  "cnn": {},
+  "drlse": {
+   "alfa": 0.0,
+   "n_iter": 50
+  },
+  "chan_vese": {
+   "mu": 0.1,
+   "n_iter": 100
+  },
+  "lsmsc": {
+   "zeta": 5.0,
+   "n_iter": 50
+  },
+  "ug_lsmsc": {
+   "zeta": 5.0,
+   "unc_thresh": 0.1,
+   "n_iter": 10
+  }
+ },
+ "ET": {
+  "cnn": {},
+  "drlse": {
+   "alfa": 0.0,
+   "n_iter": 50
+  },
+  "chan_vese": {
+   "mu": 0.1,
+   "n_iter": 100
+  },
+  "lsmsc": {
+   "zeta": 5.0,
+   "n_iter": 50
+  },
+  "ug_lsmsc": {
+   "zeta": 5.0,
+   "unc_thresh": 0.1,
+   "n_iter": 10
+  }
+ }
+}
