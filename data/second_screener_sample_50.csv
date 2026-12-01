@@ -1,0 +1,51 @@
+Lens ID,Title,Year,Second reviewer (A.R.),Second reviewer reason,First author decision (M.L.)
+051-982-736-090-025,AW-SDRLSE: Adaptive Weighting and Scalable Distance Regularized Level Set Evolution for Lymphoma Segmentation on PET Images,2021,Include,"E3 level set segments, network classifies",Include
+155-442-103-339-314,Active Contour Neural Network Identifying MRI Image Edge Computing Methods Deep Learning Bone Cancer Detection,2022,Include,"E3 level set segments, network classifies",Include
+102-827-505-493-896,Ultrasonic breast tumor extraction based on adversarial mechanism and active contour.,2022,Include,"E3 level set segments, network classifies",Include
+049-979-563-385-247,Towards automated coronary artery segmentation: A systematic review.,2022,Exclude,E1 review or survey,Exclude
+050-075-585-232-296,Machine learning for evolutive lymphoma and residual masses recognition in whole body diffusion weighted magnetic resonance images.,2021,Exclude,E4 not medical imaging,Exclude
+020-984-487-495-893,A multiphase texture-based model of active contours assisted by a convolutional neural network for automatic CT and MRI heart ventricle segmentation.,2021,Include,"E3 level set segments, network classifies",Include
+046-766-306-972-645,Deep learning based fully automatic segmentation of the left ventricular endocardium and epicardium from cardiac cine MRI.,2021,Include,"E3 level set segments, network classifies",Include
+098-787-896-854-794,Deep Learning Initialized and Gradient Enhanced Level-Set Based Segmentation for Liver Tumor From CT Images,2020,Include,"E3 level set segments, network classifies",Include
+185-302-699-636-582,Deep Multimodal Active Contour for Automatic Ischemic Stroke Lesion Segmentation,2024,Include,"E3 level set segments, network classifies",Include
+082-524-154-891-611,Automated flow-mediated dilation using neural network-based segmentation,2026,Exclude,E2 baseline or one component missing,Exclude
+052-719-308-810-16X,Segmentation of Overlapping Cervical Smear Cells Based on U-Net and Improved Level Set,2019,Include,"E3 level set segments, network classifies",Include
+104-144-043-688-276,Fast Learning from Imperfect Labels to Segment Brain Based on Active Contour Model and 3D U-Net,2021,Include,"E3 level set segments, network classifies",Include
+156-121-388-823-722,Convolutional neural network with a hybrid loss function for fully automated segmentation of lymphoma lesions in FDG PET images,2022,Include,"E3 level set segments, network classifies",Include
+175-151-150-624-797,Deep learning and particle filter-based aortic dissection vessel tree segmentation,2021,Exclude,E2 baseline or one component missing,Exclude
+009-058-280-540-887,HYBRID DEEP LEARNING MODEL OF SKIN LESION DIAGNOSIS BASED ON RESNET 50 AND CAPSULE NETWORK,2026,Exclude,E2 baseline or one component missing,Exclude
+144-297-479-947-812,Skin Lesion Image Segmentation Based on Adversarial Networks,2018,Exclude,E2 baseline or one component missing,Exclude
+070-992-426-659-51X,Uncertainty-Guided Class-Specific Adaptive PDE Refinement for Cardiac MRI Segmentation,2026,Include,"E3 level set segments, network classifies",Include
+090-868-407-573-259,From traditional to deep learning methods for skin lesion segmentation: A literature review,2025,Exclude,E1 review or survey,Exclude
+026-236-712-729-188,Research status of cardiac image segmentation based on deep learning,2023,Exclude,E1 review or survey,Exclude
+021-767-990-330-602,Improved Brain Tumor Segmentation Using Modified U-Net based on Particle Swarm Optimization Image Enhancement,2024,Exclude,E2 baseline or one component missing,Exclude
+114-045-163-591-793,Semi-supervised dual-task cross-consistency constraint network for 3D cardiac MRI segmentation,2023,Include,"E3 level set segments, network classifies",Include
+032-063-762-037-045,An improved breast cancer classification with hybrid chaotic sand cat and Remora Optimization feature selection algorithm.,2024,Exclude,E2 baseline or one component missing,Exclude
+078-551-832-720-758,Developing a Recognition System for Diagnosing Melanoma Skin Lesions Using Artificial Intelligence Algorithms.,2021,Exclude,E2 baseline or one component missing,Exclude
+043-679-597-940-779,CNN Fusion Based Brain Tumor Detection from MRI images using Active Contour Segmentation Techniques,2021,Unsure,E2 baseline or one component missing,Exclude
+136-229-530-034-679,Heart left ventricle segmentation in ultrasound images using deep learning,2020,Unsure,E2 baseline or one component missing,Exclude
+004-596-192-021-055,Automatic segmentation of the left ventricle in echocardiographic images using convolutional neural networks,2021,Exclude,E2 baseline or one component missing,Exclude
+065-726-449-788-135,A new NMF-autoencoder based CAD system for early diagnosis of prostate cancer,2016,Exclude,E2 baseline or one component missing,Exclude
+018-344-738-515-899,A comprehensive non-invasive framework for diagnosing prostate cancer,2016,Exclude,,Exclude
+176-262-341-778-316,Deep Active Contour-Based Capsule Network for Medical Image Segmentation,2022,Include,"E3 level set segments, network classifies",Include
+097-821-458-893-689,Leveraging Multiscale Level Set Algorithm With Adaptable and Attention‐Based Graph Network Model for Fine‐Grained Segmentation Over Medical Images,2026,Include,"E3 level set segments, network classifies",Include
+026-155-814-318-908,Background Subtraction-based CNN with Dual-energy Dependent Active Contour for the Extraction and Classification of Skin Lesion Descriptors,2024,Include,"E3 level set segments, network classifies",Include
+151-279-896-079-66X,Comparative Analysis Between a Deep Learning Model and a Region-Based Active Contour Model for Pulmonary Nodules Segmentation on CT,2023,Exclude,E2 baseline or one component missing,Exclude
+000-225-314-845-274,Deep Active Contour Network for Medical Image Segmentation,2020,Include,"E3 level set segments, network classifies",Include
+012-885-421-346-445,Cloud-Based Lung Tumor Detection and Stage Classification Using Deep Learning Techniques.,2022,Exclude,E2 baseline or one component missing,Exclude
+154-711-366-266-408,Enhancing liver tumor segmentation with UNet-ResNet: Leveraging ResNet's power.,2025,Include,"E3 level set segments, network classifies",Include
+096-264-491-627-66X,Audio-based deep learning classification of laryngeal pathologies with detection of precancerous and cancerous lesions using Gammatone Cepstral coefficients,2026,Exclude,E4 not medical imaging,Exclude
+193-675-107-437-400,Literature Survey on AI-Based and Traditional Methods for Kidney Tumor Segmentation: A Comparative Performance Evaluation,2025,Exclude,E1 review or survey,Exclude
+017-948-669-869-052,Brain Tumor Segmentation using Multi-level Otsu Thresholding and Chan-Vese Active Contour Model,2021,Exclude,E2 baseline or one component missing,Exclude
+060-045-888-758-864,Tumor Segmentation in Intraoperative Fluorescence Images Based on Transfer Learning and Convolutional Neural Networks.,2024,Exclude,E2 baseline or one component missing,Exclude
+065-614-026-535-674,A novel level set model initialized with guided filter for automated PET-CT image segmentation,2022,Exclude,E2 baseline or one component missing,Exclude
+187-898-242-659-541,"Kidney segmentation from DCE-MRI converging level set methods, fuzzy clustering and Markov random field modeling.",2022,Exclude,E2 baseline or one component missing,Exclude
+088-843-021-566-918,Semi-supervised COVID-19 volumetric pulmonary lesion estimation on CT images using probabilistic active contour and CNN segmentation.,2023,Include,"E3 level set segments, network classifies",Include
+163-742-986-730-150,Artificial Intelligence framework with traditional computer vision and deep learning approaches for optimal automatic segmentation of left ventricle with scar.,2023,Exclude,,Exclude
+021-365-421-916-10X,ITL-CNN: Integrated Transfer Learning-Based Convolution Neural Network for Ultrasound PCOS Image Classification,2022,Exclude,,Exclude
+096-373-643-497-124,Classification of CT Scan Images of Lungs Using Deep Convolutional Neural Network with External Shape-Based Features,2019,Exclude,,Exclude
+008-740-696-697-250,Deep weakly-supervised breast tumor segmentation in ultrasound images with explicit anatomical constraints,2021,Exclude,,Exclude
+166-453-886-188-817,Over-parametric convolution and attention mechanism-fused pleural effusion tumor cell clump segmentation network,2023,Exclude,,Exclude
+008-319-520-273-535,Novel Robust Automatic Brain-Tumor Detection and Segmentation Using Magnetic Resonance Imaging,2024,Exclude,,Exclude
+036-648-595-100-527,DeepNerve: A New Convolutional Neural Network for the Localization and Segmentation of the Median Nerve in Ultrasound Image Sequences,2020,Exclude,,Exclude
+180-732-535-983-199,KAC SegNet: A Novel Kernel-Based Active Contour Method for Lung Nodule Segmentation and Classification Using Dense AlexNet Framework,2023,Exclude,,Exclude

@@ -1,0 +1,47 @@
+# Level set and deep learning hybrids for medical image segmentation: review data and case study
+
+This repository accompanies the review article
+
+> M. Larbi, A. Rouini, *From Active Contours to Deep Networks: A Review of Level Set and Deep Learning Hybrids for Medical Image Segmentation* (submitted to Medical & Biological Engineering & Computing).
+
+It contains the screening data of the systematic literature search and the code and results of the BraTS 2021 case study (Section 6 of the article).
+
+## Contents
+
+```
+data/
+  screening_449_records.csv        all screened records with the authors' decisions and exclusion reasons
+  included_214_studies.csv         the 214 included studies with hybrid family, organ and modality
+  second_screener_sample_50.csv    random sample of 50 records screened independently by the second reviewer
+code/
+  ugls.py                          level set models: DRLSE, Chan-Vese, LSMSC and uncertainty-guided LSMSC, Dice, HD95
+  case_study_colab.ipynb           full case study (Google Colab)
+  case_study_kaggle.ipynb          same notebook adapted to Kaggle
+results/
+  test_results_per_patient.csv     3-D Dice and HD95 per test patient, method and target (with and without LCC)
+  validation_tuning.csv            parameter search on the 15 validation patients
+  gate_vs_errors.csv               share of U-Net errors inside the uncertainty gate (validation)
+  figure_case_study.png            qualitative example (Fig. 6 of the article)
+```
+
+## Literature search
+
+- Source: Lens.org, searched on 29 November 2026; journal articles, conference papers and book chapters, 2015-2026.
+- 526 records identified, 77 removed before screening, 449 screened on title and abstract, 219 passed screening, 5 excluded at classification, 214 included.
+- Exclusion codes: E1 review or survey; E2 level set only as a baseline, or one component missing; E3 level set segments and the network only classifies; E4 not medical imaging.
+- The column `AI suggestion` holds the initial suggestion of an AI assistant (Claude, Anthropic). Every decision in `Decision (authors)` was made by the authors.
+- Hybrid families: A post-processing or initialisation; B learned level set parameters; C level set energy as training loss; D evolution unrolled into network layers; E uncertainty-guided refinement; F level set produces training labels. Studies in two families are listed with both (for example `A;D`).
+
+## Case study
+
+- Data: BraTS 2021 training set (RSNA-ASNR-MICCAI). The data are not redistributed here; the notebooks download them from Kaggle (`dschettler8845/brats-2021-task1`), which requires a Kaggle account.
+- Protocol: 300 patients drawn with seed 2026, split by patient 210 / 30 / 60. One 2-D U-Net with MC dropout per target (whole tumour on FLAIR, enhancing tumour on T1-Gd). Parameters chosen on 15 validation patients; test set evaluated once.
+- Running: open `code/case_study_colab.ipynb` in Google Colab, select a T4 GPU and run all cells. Training takes about 1.5 hours; refinement and evaluation about 1.5 hours more. Trained models and results are written to Google Drive, and an interrupted run resumes where it stopped.
+
+## Citation
+
+If you use these data or code, please cite the article above (full reference to be added on publication).
+
+## License
+
+Code: MIT License (see `LICENSE`). Screening data: CC BY 4.0. BraTS 2021 data remain under their own terms.

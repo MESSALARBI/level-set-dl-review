@@ -1,0 +1,23 @@
+target,method,params,val_dice,val_hd95
+WT,cnn,{},0.9197,18.79
+WT,drlse,"alfa=-1, n_iter=50",0.8822,19.68
+WT,drlse,"alfa=0, n_iter=50",0.8925,20.23
+WT,chan_vese,"mu=0.1, n_iter=100",0.8864,23.80
+WT,lsmsc,"zeta=5, n_iter=50",0.7494,24.73
+WT,ug_lsmsc,"zeta=5, tau=0.02, n_iter=10",0.9152,19.72
+WT,ug_lsmsc,"zeta=5, tau=0.02, n_iter=30",0.9138,20.70
+WT,ug_lsmsc,"zeta=5, tau=0.05, n_iter=10",0.9180,19.61
+WT,ug_lsmsc,"zeta=5, tau=0.05, n_iter=30",0.9170,20.60
+WT,ug_lsmsc,"zeta=5, tau=0.1, n_iter=10",0.9189,19.58
+WT,ug_lsmsc,"zeta=5, tau=0.1, n_iter=30",0.9182,20.47
+ET,cnn,{},0.8970,11.90
+ET,drlse,"alfa=-1, n_iter=50",0.8406,9.13
+ET,drlse,"alfa=0, n_iter=50",0.8539,11.29
+ET,chan_vese,"mu=0.1, n_iter=100",0.7748,18.96
+ET,lsmsc,"zeta=5, n_iter=50",0.6240,15.51
+ET,ug_lsmsc,"zeta=5, tau=0.02, n_iter=10",0.8907,12.05
+ET,ug_lsmsc,"zeta=5, tau=0.02, n_iter=30",0.8888,12.12
+ET,ug_lsmsc,"zeta=5, tau=0.05, n_iter=10",0.8944,12.02
+ET,ug_lsmsc,"zeta=5, tau=0.05, n_iter=30",0.8936,12.13
+ET,ug_lsmsc,"zeta=5, tau=0.1, n_iter=10",0.8966,11.99
+ET,ug_lsmsc,"zeta=5, tau=0.1, n_iter=30",0.8962,12.12
