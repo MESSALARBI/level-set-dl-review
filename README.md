@@ -10,9 +10,11 @@ It contains the screening data of the systematic literature search and the code 
 
 ```
 data/
-  screening_449_records.csv        all screened records with the authors' decisions and exclusion reasons
-  included_214_studies.csv         the 214 included studies with hybrid family, organ and modality
+  search_strings.txt               verbatim Lens.org queries and citation-tracking protocol
+  screening_865_records.csv        all screened records (original query, extended query, citation tracking) with decisions and reasons
+  included_studies.csv             the 355 included studies with hybrid family, organ and modality
   second_screener_sample_50.csv    random sample of 50 records screened independently by the second reviewer
+  (screening_449_records.csv and included_214_studies.csv: first-round files, kept for traceability)
 code/
   ugls.py                          level set models: DRLSE, Chan-Vese, LSMSC and uncertainty-guided LSMSC, Dice, HD95
   case_study_colab.ipynb           full case study (Google Colab)
@@ -36,8 +38,9 @@ The trained U-Net weights (`unet_WT.pt`, `unet_ET.pt`, about 30 MB each) are att
 
 ## Literature search
 
-- Source: Lens.org, searched on 29 November 2026; journal articles, conference papers and book chapters, 2015-2026.
-- 526 records identified, 77 removed before screening, 449 screened on title and abstract, 219 passed screening, 5 excluded at classification, 214 included.
+- Sources: Lens.org (original query 29 November 2026, extended query 1 December 2026) and forward citation tracking in OpenAlex; journal articles, conference papers and book chapters, 2015-2026. Query strings in `data/search_strings.txt`.
+- 865 records screened (449 original, 376 extended query, 40 citation tracking), 510 excluded, 355 included.
+- The 416 records of the update were screened and classified jointly by both authors, by consensus.
 - Exclusion codes: E1 review or survey; E2 level set only as a baseline, or one component missing; E3 level set segments and the network only classifies; E4 not medical imaging.
 - The column `AI suggestion` holds the initial suggestion of an AI assistant (Claude, Anthropic). Every decision in `Decision (authors)` was made by the authors.
 - Hybrid families: A post-processing or initialisation; B learned level set parameters; C level set energy as training loss; D evolution unrolled into network layers; E uncertainty-guided refinement; F level set produces training labels. Studies in two families are listed with both (for example `A;D`).
