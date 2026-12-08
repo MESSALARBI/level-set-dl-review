@@ -1,0 +1,9 @@
+{
+ "tumour_slices": 6293,
+ "removable": 3951,
+ "healthy_filled": 1473,
+ "explained": 910,
+ "patients_removable": 96,
+ "median_px_kept": 1162.0,
+ "median_px_all": 1422.0
+}

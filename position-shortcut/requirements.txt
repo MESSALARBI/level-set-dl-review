@@ -1,0 +1,5 @@
+# for code/reproduce.py (the notebooks install what they need)
+numpy
+pandas
+scipy
+matplotlib>=3.7

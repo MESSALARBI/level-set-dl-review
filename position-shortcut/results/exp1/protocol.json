@@ -1,0 +1,46 @@
+{
+ "P": {
+  "seed": 2026,
+  "n_train": 210,
+  "n_test": 100,
+  "crop": [
+   24,
+   216
+  ],
+  "min_brain_px": 1000,
+  "min_tumour_px": 30,
+  "N_grid": [
+   5,
+   10,
+   20,
+   40,
+   80,
+   160,
+   210
+  ],
+  "arms": [
+   "usual",
+   "matched"
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "height_bins": 20,
+  "steps": 2000,
+  "batch": 64,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "n_healthy_fill": 2000,
+  "max_explained_per_patient": 10,
+  "ig_steps": 16,
+  "occ_patch": 32,
+  "occ_stride": 24,
+  "n_boot": 1000,
+  "margin": 0.05
+ },
+ "written": "2026-12-07 21:00:46 UTC"
+}
