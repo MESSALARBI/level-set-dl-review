@@ -1,8 +1,6 @@
 # Slice-position shortcut in BraTS tumour detection
 
-Code and results for
-
-> M. Larbi, A. Rouini, *When the heatmap finds the tumour, does the network use it? Training-set size and slice-position shortcuts in BraTS tumour detection* (manuscript).
+Code and results of an experiment on BraTS 2021. Article reference to be added on publication.
 
 ## Check the numbers (no GPU, no images)
 
