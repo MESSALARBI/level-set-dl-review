@@ -85,7 +85,7 @@ Some texts inside the zip and in `cmpb/` were written before the first submissio
 
 ## 3. Slice-position shortcut (in preparation)
 
-The folder `position-shortcut/` holds the code and results of a third study on BraTS 2021; its own `README.md` describes it. Its networks are trained on subsets of the 210 training patients of `results/split.json`, and its 100 test patients come from outside that 300-patient split. Article reference to be added on publication.
+The folder `position-shortcut/` holds the code and results of a third study on BraTS 2021; its own `README.md` describes it. Its networks (70 ResNet-18 and 24 DenseNet-121) are trained on subsets of the 210 training patients of `results/split.json`. Its 100 test patients come from outside that 300-patient split; five of them are also among the 60 CMPB test patients in `cmpb/phase1/phase1_split.json`. Article reference to be added on publication.
 
 ## Citation
 
