@@ -1,0 +1,12 @@
+model,method
+N005_s0,ug_tau0.1
+N005_s1,ug_tau0.1
+N005_s2,ug_var_10
+N010_s0,cnn
+N010_s1,ug_tau0.1
+N010_s2,ug_tau0.1
+N025_s0,cnn
+N025_s1,cnn
+N025_s2,cnn
+N050_s0,cnn
+N210_ref,cnn
