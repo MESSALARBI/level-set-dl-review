@@ -18,10 +18,12 @@ code/
   exp0_slice_position.ipynb   experiment 0: tumour presence from slice position alone
   exp1_colab.ipynb            experiment 1: 70 networks (Google Colab)
   exp1_kaggle.ipynb           same experiment, continued on Kaggle
+  exp2_kaggle.ipynb           experiment 2: 24 DenseNet-121 networks (Kaggle), with its result cell
   reproduce.py                statistics and Figures 3-4 from the saved outputs
+  sensitivity.py              sensitivity analyses (Table 6 and Online Resource 1), chosen after the primary results
 results/exp0/
   result.json                 position-only AUC, AUC after height matching, decision
-  auc_table.csv               Table 3 of the article
+  auc_table.csv               Table 4 of the article
   matched_counts.csv          slices left after height matching at each N
 results/exp1/
   protocol.json               settings saved before training (7 December 2026, 21:00:46 UTC)
@@ -35,6 +37,8 @@ results/exp1/
   runs/random_sS.npz          the same map scores for networks with random weights
   results_by_N.csv            values and 95% intervals by arm and training size
   result.json                 primary comparison and conclusion
+results/exp2/                 same files as exp1 for DenseNet-121 (result.json: pre-set verdict and all outcomes)
+results/sensitivity/           output of sensitivity.py
 figures/                      Figures 1, 3 and 4 of the article
 ```
 
@@ -44,6 +48,7 @@ BraTS 2021 images are not included. The notebooks download them from Kaggle (`ds
 
 ## Notes
 
+- Experiment 2: all 24 networks in one Kaggle run (PyTorch 2.11). An earlier interactive run stopped after ten networks and was discarded unseen.
 - Fifty-eight networks were trained on Google Colab (PyTorch 2.14). The twelve with seed 4 and N >= 10 were trained on Kaggle (PyTorch 2.11).
 - Notebook headings and messages were translated to English after the experiments; calculations are unchanged. Notebooks are stored without outputs.
 - Network weights were not kept. Retraining follows the same protocol, but GPU non-determinism can change the last decimals.

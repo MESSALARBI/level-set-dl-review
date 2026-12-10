@@ -1,0 +1,45 @@
+{
+ "P": {
+  "model": "densenet121",
+  "seed": 2026,
+  "n_train": 210,
+  "n_test": 100,
+  "crop": [
+   24,
+   216
+  ],
+  "min_brain_px": 1000,
+  "min_tumour_px": 30,
+  "N_grid": [
+   5,
+   20,
+   80,
+   210
+  ],
+  "arms": [
+   "usual",
+   "matched"
+  ],
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "height_bins": 20,
+  "steps": 2000,
+  "batch": 64,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "n_healthy_fill": 2000,
+  "n_boot": 1000,
+  "margin": 0.05
+ },
+ "rules": [
+  "Primary: matched minus usual, averaged over the 4 sizes, for rho (clipped 0-1) and Grad-CAM L; bootstrap over patients and seeds; Holm over the two.",
+  "positive = adjusted p < 0.05, 95% CI above 0 and estimate > margin; equivalent = 90% CI inside the margin.",
+  "rho positive + L equivalent: networks use position, heatmaps do not show it. Both positive: heatmaps show it. rho equivalent: not relied on. Else inconclusive.",
+  "Replication of experiment 1 = the same conclusion. Same training and test patients as experiment 1: tests another network, not other patients.",
+  "Secondary, set in advance here: after balancing test slices for height (20 bins), gap in rho and in AUC, and output-height correlation on tumour-free slices."
+ ],
+ "written": "2026-12-09 06:53:31 UTC"
+}
