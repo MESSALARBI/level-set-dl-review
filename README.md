@@ -4,15 +4,15 @@ This repository holds the data, code and results of three related studies by M. 
 
 | Study | Status | Where |
 |---|---|---|
-| Review and BraTS 2021 case study | submitted to *Biomedical Signal Processing and Control* | `data/`, `code/`, `results/`, `figures/`; weights in release **v1.0** |
+| Review and BraTS 2021 case study | submitted to *Biomedical Signal Processing and Control* (BSPC-D-26-25754) | `data/`, `code/`, `results/`, `figures/`; weights in release **v1.0** |
 | Uncertainty-guided level-set refinement with oracle gates and limited training data | submitted to *Computer Methods and Programs in Biomedicine* (CMPB-D-26-10525) | `cmpb/`, identical to release **v2.1-cmpb** |
-| Slice-position shortcut in BraTS tumour detection | in preparation | `position-shortcut/` |
+| Slice-position shortcut in BraTS tumour detection | under review (journal not named during double-blind review) | `position-shortcut/` |
 
 All three use the same BraTS 2021 patient split (`results/split.json`).
 
 ## 1. Review and case study (BSPC)
 
-> M. Larbi, A. Rouini, *From Active Contours to Deep Networks: A Review of Level Set and Deep Learning Hybrids for Medical Image Segmentation* (submitted to Biomedical Signal Processing and Control).
+> M. Larbi, A. Rouini, *From Active Contours to Deep Networks: A Review of Level Set and Deep Learning Hybrids for Medical Image Segmentation* (submitted to Biomedical Signal Processing and Control, BSPC-D-26-25754).
 
 It contains the screening data of the systematic literature search and the code and results of the BraTS 2021 case study (Section 6 of the article).
 
@@ -83,7 +83,7 @@ Patient sets, in `cmpb/phase1/phase1_split.json`:
 
 Some texts inside the zip and in `cmpb/` were written before the first submission and are out of date: the README of the release speaks of the "revised manuscript" and of an experiment "run for the revision", and the header of the phase-1 notebook cites the review as MBEC-D-26-05530. The files themselves are left unchanged so that they match the release; the current references are those given here. The earlier release v2.0-cmpb is kept for traceability.
 
-## 3. Slice-position shortcut (in preparation)
+## 3. Slice-position shortcut (under review)
 
 The folder `position-shortcut/` holds the code and results of a third study on BraTS 2021; its own `README.md` describes it. Its networks (70 ResNet-18 and 24 DenseNet-121) are trained on subsets of the 210 training patients of `results/split.json`. Its 100 test patients come from outside that 300-patient split; five of them are also among the 60 CMPB test patients in `cmpb/phase1/phase1_split.json`. Article reference to be added on publication.
 
