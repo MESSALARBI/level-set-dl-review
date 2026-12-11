@@ -4,15 +4,15 @@ This repository holds the data, code and results of three related studies by M. 
 
 | Study | Status | Where |
 |---|---|---|
-| Review and BraTS 2021 case study | submitted to *Computerized Medical Imaging and Graphics* (CMIG-D-26-06382) | `data/`, `code/`, `results/`, `figures/`; weights in release **v1.0** |
+| Review and BraTS 2021 case study | submitted to *Biomedical Signal Processing and Control* | `data/`, `code/`, `results/`, `figures/`; weights in release **v1.0** |
 | Uncertainty-guided level-set refinement with oracle gates and limited training data | submitted to *Computer Methods and Programs in Biomedicine* (CMPB-D-26-10525) | `cmpb/`, identical to release **v2.1-cmpb** |
 | Slice-position shortcut in BraTS tumour detection | in preparation | `position-shortcut/` |
 
 All three use the same BraTS 2021 patient split (`results/split.json`).
 
-## 1. Review and case study (CMIG)
+## 1. Review and case study (BSPC)
 
-> M. Larbi, A. Rouini, *From Active Contours to Deep Networks: A Review of Level Set and Deep Learning Hybrids for Medical Image Segmentation* (submitted to Computerized Medical Imaging and Graphics, CMIG-D-26-06382).
+> M. Larbi, A. Rouini, *From Active Contours to Deep Networks: A Review of Level Set and Deep Learning Hybrids for Medical Image Segmentation* (submitted to Biomedical Signal Processing and Control).
 
 It contains the screening data of the systematic literature search and the code and results of the BraTS 2021 case study (Section 6 of the article).
 
@@ -32,7 +32,7 @@ code/
 results/
   split.json                       BraTS 2021 patient IDs of the 210 training, 30 validation and 60 test patients
   best_params.json                 parameters selected on the validation patients
-  table_case_study.csv             Table 2 of the article, with and without largest-connected-component post-processing
+  table_case_study.csv             Table 3 of the article, with and without largest-connected-component post-processing
   test_results_per_patient.csv     3-D Dice and HD95 per test patient, method and target (with and without LCC)
   validation_tuning.csv            parameter search on the 15 validation patients
   gate_vs_errors.csv               share of U-Net errors inside the uncertainty gate (validation)
@@ -61,7 +61,7 @@ The trained U-Net weights (`unet_WT.pt`, `unet_ET.pt`, about 30 MB each) are att
 - Protocol: 300 patients drawn with seed 2026, split by patient 210 / 30 / 60. One 2-D U-Net with MC dropout per target (whole tumour on FLAIR, enhancing tumour on T1-Gd). Parameters chosen on 15 validation patients; test set evaluated once.
 - Exploratory run: drawn with the same seed 2026, it used the first 120 of the 300 shuffled patients, that is the first 120 of the 210 training patients; none of them is in the validation or test sets.
 - Running: open `code/case_study_colab.ipynb` in Google Colab, select a T4 GPU and run all cells. Trained models and results are written to `MyDrive/UG_LSMSC/final/`, and an interrupted run resumes where it stopped.
-- Reproducing Table 2 without retraining: download `unet_WT.pt` and `unet_ET.pt` from release v1.0, put them in `MyDrive/UG_LSMSC/final/`, and run the notebook; it detects the weights and skips training. The patient split is rebuilt from the seed and can be checked against `results/split.json`.
+- Reproducing Table 3 without retraining: download `unet_WT.pt` and `unet_ET.pt` from release v1.0, put them in `MyDrive/UG_LSMSC/final/`, and run the notebook; it detects the weights and skips training. The patient split is rebuilt from the seed and can be checked against `results/split.json`.
 - Retraining from scratch follows the same protocol, but GPU non-determinism can change the last decimals.
 
 ## 2. Oracle gates and limited training data (CMPB)
